@@ -124,6 +124,95 @@ Other notable entries observed in the supplied report included an UnrealIRCd bac
 
 The lab demonstrated that Nmap options and port ranges affect the information reported, and that a completed scan is not always proof that a specific port was detected. The packet captures revealed ICMP and FTP activity and a hidden message; the supplied Nessus file contained a critical Ghostcat finding on TCP port 8009. Findings based on banners, TTL values, and imported scan data should be reported with their evidence and limitations.
 
+## Evidence
+
+### Part A — Nmap
+
+**Python HTTP server setup**
+
+![Python HTTP server listening on port 8000](evidence/server-start.png)
+
+**Nmap port 8000 scan**
+
+![Nmap detected port 8000 open](evidence/nmap-port-8000.png)
+
+**Service/version detection**
+
+![Nmap service and version detection](evidence/nmap-service-version.png)
+
+**Verbose scan**
+
+![Nmap verbose scan output](evidence/nmap-verbose.png)
+
+**TCP connect scan**
+
+![Nmap TCP connect scan output](evidence/nmap-tcp-connect.png)
+
+**Ports 1–100**
+
+![Nmap scan of ports 1 through 100](evidence/nmap-ports-1-100.png)
+
+**Ports 1–1000**
+
+![Nmap scan of ports 1 through 1000](evidence/nmap-ports-1-1000.png)
+
+### Part B — Metasploit
+
+**Initial packet-capture permission error**
+
+![Metasploit permission error before using the loopback interface](evidence/metasploit-permission-error.png)
+
+**Loopback interface setting**
+
+![Metasploit configured to use interface lo](evidence/metasploit-loopback-interface.png)
+
+**Loopback scan result**
+
+![Metasploit completed the one-host scan](evidence/metasploit-loopback-result.png)
+
+### Part C — Packet captures
+
+**packet1.pcap ICMP traffic**
+
+![Wireshark view of ICMP traffic in packet1.pcap](evidence/packet1-wireshark.png)
+
+**packet2.pcap FTP exchange**
+
+![Wireshark FTP filter showing the retrieved file](evidence/packet2-ftp-filter.png)
+
+**Exported FTP object**
+
+![Exported FTP object filename and size](evidence/ftp-exported-object.png)
+
+**TinyURL preview**
+
+![TinyURL preview showing its redirect destination](evidence/tinyurl-preview.png)
+
+**Cipher message**
+
+![Cipher symbols from the Club Tux document](evidence/club-tux-cipher.png)
+
+### Part C — Nessus
+
+**Imported scan summary**
+
+![Nessus imported scan summary](evidence/nessus-imported-summary.png)
+
+**Ghostcat finding in the Nessus XML**
+
+![Ghostcat XML entry showing port, protocol, CVE, CVSS, and exploit fields](evidence/nessus-ghostcat-xml.png)
+
+**Ghostcat finding details in Nessus**
+
+![Nessus Ghostcat plugin details and CVSS score](evidence/nessus-ghostcat-details.png)
+
+**Nessus plugin output**
+
+![Nessus plugin output for the Ghostcat finding](evidence/nessus-ghostcat-output.png)
+
+### Question 4 — TTL examples
+
+![Three TTL examples from the worksheet](evidence/ttl-examples.png)
 ## References
 
 - Lab 6 Scanning assignment sheet and TASK W6/W7 worksheet supplied in the VLE.
