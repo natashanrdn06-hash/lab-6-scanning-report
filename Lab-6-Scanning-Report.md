@@ -1,7 +1,7 @@
 # Lab 6 — Scanning and Vulnerability Analysis
 
 **Name:** Natasha binti Nordin
-**Class / group:** L01-B03
+**Class / group:** L01-B03 
 **Date performed:** 2–3 December 2026  
 **Platform:** Kali Linux, Nessus Essentials Plus, Wireshark  
 
